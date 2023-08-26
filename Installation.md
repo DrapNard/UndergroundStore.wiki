@@ -24,10 +24,10 @@
 2. [Activate Proton](https://github.com/DrapNard/InfiniteFusion-Launcher/wiki/Installation/_edit#activate-proton)
 3. [Add the Launcher into steam library](https://github.com/DrapNard/InfiniteFusion-Launcher/wiki/Installation/_edit#add-no-steam-games)
 4. Run it for download Proton (Normally after the download you receive a error `You must install .Net Desktop Runtime to run this application` just close the window)
-5. After that run Protontricks and select the `Non-Steam shortcut: Pokémon Infinite Fusion Launcher.exe` (normally wineprefixe that's run after a time if you have an error `You are using 64-bit WINEPREFIX ...` just click ok)
+5. After that run Protontricks and select the `Non-Steam shortcut: Pokémon Infinite Fusion Launcher.exe:...` (normally wineprefixe that's run after a time if you have an error `You are using 64-bit WINEPREFIX ...` just click ok)
 6. Select `Select the default wineprefix` and click ok
 7. Select `Run Explorer` and click ok
-8. Go to your download folder and run the installer of .net 6 (`windowsdesktop-runtime-6.X.X-win-x64.exe`) and install it
+8. Go to your download folder and run the installer of .net 6 (`windowsdesktop-runtime-6.0.21-win-x64.exe`) and install it
 9. After all close windows of protontricks
 10. Now you can launch the launcher with Steam
 
