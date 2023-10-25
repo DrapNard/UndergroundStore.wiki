@@ -20,7 +20,7 @@
 
 ### Installation
 
-1. Download the latest version of the launcher from [the release](https://github.com/DrapNard/InfiniteFusion-Launcher/releases/download/1.5/Pokemon.Infinite.Fusion.Launcher.Linux.MacOS.tar) and uncompressed it to your installation path
+1. Download the latest version of the launcher from [the release](https://github.com/DrapNard/InfiniteFusion-Launcher/releases) and uncompressed it to your installation path
 2. [Activate Proton](https://github.com/DrapNard/InfiniteFusion-Launcher/wiki/Installation/_edit#activate-proton)
 3. [Add the Launcher into steam library](https://github.com/DrapNard/InfiniteFusion-Launcher/wiki/Installation/_edit#add-no-steam-games)
 4. Run it for download Proton (Normally after the download you receive a error `You must install .Net Desktop Runtime to run this application` just close the window)
