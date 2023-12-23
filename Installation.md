@@ -2,6 +2,12 @@
 
 ## Windows
 
+### Prerequisites
+
+* Install [.Net 6 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.21-windows-x64-installer)
+
+### Installation
+
 1. Download the latest version of the launcher from [project releases](https://github.com/DrapNard/InfiniteFusion-Launcher/releases).
 2. Run the installer program and follow the instructions.
 3. Once installation is complete, open the launcher.
